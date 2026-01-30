@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CityCare Hospital - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="logo"> 
+        <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="1" y="1" width="22" height="22" rx="4" fill="#2b7a78"></rect>
+          <path d="M12 6v12M6 12h12" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand">CityCare Hospital</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="banner" id="home">
+      <div class="banner-content">
+        <h1>Compassionate care. Advanced medicine.</h1>
+        <p>24/7 emergency services • Expert specialists • Patient-centered care</p>
+        <a class="cta" href="#register">Register as a Patient</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="services" class="services">
+      <h2>Our Services</h2>
+      <p>General Medicine · Pediatrics · Emergency · Diagnostics · Surgery</p>
+    </section>
+
+    <section id="register" class="register">
+      <h2>Patient Registration</h2>
+      <form id="registrationForm" novalidate>
+        <div class="form-row">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="0" max="120" placeholder="30" required>
+          <span class="error" id="ageError"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="contact">Contact Number</label>
+          <input type="tel" id="contact" name="contact" placeholder="10-digit phone" required>
+          <span class="error" id="contactError"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-row">
+          <button type="submit" class="submit-btn">Submit Registration</button>
+        </div>
+
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <p>Phone: (555) 123-4567 • Email: info@citycare.example</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 CityCare Hospital. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
